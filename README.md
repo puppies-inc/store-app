@@ -2,6 +2,8 @@
 
 Minimal Rails 8 demo application for managing products.
 
+Last updated: 2026-12-09
+
 ## Stack
 
 - Ruby 3.4.8
